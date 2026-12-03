@@ -3,16 +3,16 @@
 # Category: Live Lab Problems
 # Question: Problem 3 (Q.3 Vehicle System)
 # Score: 1/1 (5/5 Test Cases Passed)
-# Synced: Thursday, December 3, 2026 at 9:49 AM
+# Synced: Thursday, December 3, 2026 at 10:04 AM
 
 # Write your Python solution below
 class Vehicle:
     def start(self):
-        print("vehicle will start")
+        print(f" {self.name} is starting...")
 class Car(Vehicle):
-    pass
+    name="car"
 class Bike(Vehicle):
-    pass
+    name="bike"
 obj1=Car()
 obj1.start()
 obj2=Bike()
