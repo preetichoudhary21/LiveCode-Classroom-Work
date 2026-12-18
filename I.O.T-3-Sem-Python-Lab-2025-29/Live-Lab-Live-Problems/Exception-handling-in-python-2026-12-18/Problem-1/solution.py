@@ -10,7 +10,7 @@ num1=int(input())
 num2=int(input())
 try:
     if num2==0:
-        print("Vannot divide by zero!")
+        print("cannot divide by zero!")
     else:
         print(num1/num2)
 except:
